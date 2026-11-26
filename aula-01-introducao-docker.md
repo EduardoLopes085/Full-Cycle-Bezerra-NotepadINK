@@ -1,0 +1,22 @@
+# AULA 01 - GERAÇÃO BEZERRA - INTRODUÇÃO AO CURSO E AO DOCKER
+
+## Comandos
+
+### Docker
+
+* `docker -v`: VERIFICAR QUAL A VERSÃO DO DOCKER.
+* `docker ps`: LISTAR TODOS OS CONTAINERS QUE ESTÃO EXECUTANDO.
+* `docker image ls`: LISTAR TODAS AS IMAGENS.
+* `docker ps -a`: BUSCA TODOS OS CONTAINERS, ESTEJAM EXECUTANDO OU NÃO.
+* `docker run -it ubuntu bash`: BAIXA/USA A IMAGEM DO UBUNTU, JÁ CRIA O CONTAINER E DEIXA O BASH ABERTO.
+* `docker stop 678ddd5f5599`: PARA UM CONTAINER PELO ID.
+* `docker start 678ddd5f5599`: REINICIA O CONTAINER PELO ID.
+* `docker exec -it 678ddd5f5599 bash`: REEXECUTA O BASH DO UBUNTU.
+* `docker rm f559a602df69`: REMOVE O CONTAINER PELO ID.
+* `docker rmi 5e2309035332`: REMOVE A IMAGEM PELO ID.
+
+### Dentro do Ubuntu (bash)
+
+* `ls`: LISTA OS ITENS NO UBUNTU.
+* `cd home`: ENTRA EM UMA PASTA NO UBUNTU.
+* `mkdir teste`: CRIA UMA PASTA NO UBUNTU.
